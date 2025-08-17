@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="weather-box">
+      <h2>The Weather</h2>
+      <h1>16°</h1>
+      <h2>London</h2>
+      <p>06:09 Monday Sep 19</p>
+      <div class="icon-text">
+        <i class="fas fa-cloud"></i>
+        <span>Cloudy</span>
+      </div>
+    </div>
+    
+    <div class="panel">
+      <div class="search-box">
+        <input type="text" placeholder="Search Location..." />
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <ul class="cities">
+        <li>New York</li>
+        <li>California</li>
+        <li>Paris</li>
+        <li>Tokyo</li>
+      </ul>
+        <hr class="divider">
+       <div class="details">
+        <h3>Weather Details</h3>
+        <div class="detail"><span>Cloud</span><span>89%</span></div>
+        <div class="detail"><span>Humidity</span><span>64%</span></div>
+        <div class="detail"><span>Wind</span><span>8km/h</span></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

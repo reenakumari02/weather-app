@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://cdn.pixabay.com/photo/2014/10/23/00/48/cumulus-499176_1280.jpg') no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.weather-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+.weather-box h1 {
+  font-size: 80px;
+  font-weight: 500;
+}
+
+.weather-box .icon-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.weather-box i {
+  font-size: 24px;
+}
+
+.panel {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+.search-box {
+  display: flex;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 40px;
+  border: none;
+  background: darkgrey;
+  color: white;
+  cursor: pointer;
+}
+
+.search-box button:hover{
+  background:white;
+  color:black;
+}
+
+.search-box i {
+  font-size: 18px;
+}
+
+
+.cities {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.cities li {
+  padding: 15px 0;
+  font-size: 16px;
+  cursor: pointer;
+  border-bottom: 0px solid rgba(255, 255, 255, 0.1);
+}
+
+.details h3 {
+  margin-bottom: 10px;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 16px;
+  padding:15px 0;
+}
+
+@media screen and (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .weather-box {
+    align-items: center;
+    text-align: center;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+
+  .panel {
+    width: 100%;
+    border-radius: 10px;
+  }
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: white;
+}
+
+
+.divider {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 30px 0 20px;
+}
